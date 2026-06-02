@@ -1,0 +1,8 @@
+{
+  "solution": {
+    "path": "..\\YoutubeOpenGL.sln",
+    "projects": [
+      "YoutubeOpenGL\\YoutubeOpenGL.vcxproj"
+    ]
+  }
+}
