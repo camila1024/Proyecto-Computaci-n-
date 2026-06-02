@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\programming\\Proyecto Computaci\u00F3n AUS\\Proyecto Computaci\u00F3n\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BE27DE9A-71FA-4D91-A4B1-1ACEDB427546}|YoutubeOpenGL\\YoutubeOpenGL.vcxproj|C:\\programming\\Proyecto Computaci\u00F3n AUS\\Proyecto Computaci\u00F3n\\YoutubeOpenGL\\SceneManager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BE27DE9A-71FA-4D91-A4B1-1ACEDB427546}|YoutubeOpenGL\\YoutubeOpenGL.vcxproj|solutionrelative:YoutubeOpenGL\\SceneManager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE27DE9A-71FA-4D91-A4B1-1ACEDB427546}|YoutubeOpenGL\\YoutubeOpenGL.vcxproj|C:\\programming\\Proyecto Computaci\u00F3n AUS\\Proyecto Computaci\u00F3n\\YoutubeOpenGL\\Crewmate.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BE27DE9A-71FA-4D91-A4B1-1ACEDB427546}|YoutubeOpenGL\\YoutubeOpenGL.vcxproj|solutionrelative:YoutubeOpenGL\\Crewmate.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Crewmate.cpp",
+              "DocumentMoniker": "C:\\programming\\Proyecto Computaci\u00F3n AUS\\Proyecto Computaci\u00F3n\\YoutubeOpenGL\\Crewmate.cpp",
+              "RelativeDocumentMoniker": "YoutubeOpenGL\\Crewmate.cpp",
+              "ToolTip": "C:\\programming\\Proyecto Computaci\u00F3n AUS\\Proyecto Computaci\u00F3n\\YoutubeOpenGL\\Crewmate.cpp",
+              "RelativeToolTip": "YoutubeOpenGL\\Crewmate.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-01T18:10:41.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SceneManager.cpp",
+              "DocumentMoniker": "C:\\programming\\Proyecto Computaci\u00F3n AUS\\Proyecto Computaci\u00F3n\\YoutubeOpenGL\\SceneManager.cpp",
+              "RelativeDocumentMoniker": "YoutubeOpenGL\\SceneManager.cpp",
+              "ToolTip": "C:\\programming\\Proyecto Computaci\u00F3n AUS\\Proyecto Computaci\u00F3n\\YoutubeOpenGL\\SceneManager.cpp",
+              "RelativeToolTip": "YoutubeOpenGL\\SceneManager.cpp",
+              "ViewState": "AgIAAOMBAAAAAAAAAAAMwPYBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-01T03:47:26.632Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
